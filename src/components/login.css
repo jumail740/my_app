@@ -1,0 +1,104 @@
+/* .form{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+    background-color: chocolate;
+    height: 100vh;
+}
+p{
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: larger;
+}
+.form input{
+    padding:10px 20px;
+    width: 200px;
+
+}
+.form input::placeholder{
+ padding-left: 50px;
+} */
+/* body{
+  display: flex;
+  justify-content: center;
+} */
+
+
+ .form{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* background-color: brown; */
+ }
+
+.login-card{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  border: 1px solid black;
+  width: 400px;
+  height: 400px;
+  text-align: center;
+  background-color: cornflowerblue;
+}
+
+.head{
+  padding-top: 30px;
+  font-size: x-large;
+}
+
+.username{
+  padding-top: 40px;
+}
+
+.username input{
+  width: 250px;
+  height: 30px;
+  border: none;
+  outline: none;
+  border-radius: 5px;
+  padding-left: 10px;
+}
+
+.pass{
+  padding-top: 35px;
+}
+
+.pass input{
+  width: 250px;
+  height: 30px;
+  border: none;
+  outline: none;
+  border-radius: 5px;
+  padding-left: 10px;
+}
+
+.forget{
+  font-size: x-small;
+  text-align: end;
+  padding-right: 30px;
+  padding-top: 5px;
+}
+
+.login-btn{
+  padding-top: 40px;
+}
+
+.login-btn button{
+  width: 100px;
+  padding:10px 20px;
+  border-radius: 20px;
+  /* background-color: rgb(61, 55, 178); */
+}
+
+.create{
+  padding-top: 10px;
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+  font-size: small;
+}
